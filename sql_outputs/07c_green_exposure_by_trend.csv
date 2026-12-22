@@ -1,0 +1,4 @@
+direction,num_companies_with_green_loans,green_exposure_gbp,pct_of_green_exposure_to_paired_companies
+Decreasing,34,1886240000.00,42.85
+Increasing,33,1401320000.00,31.83
+Relatively stable,26,1114580000.00,25.32

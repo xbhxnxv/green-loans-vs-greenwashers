@@ -1,0 +1,89 @@
+bank_name,measure,value
+All banks,Total Exposure,14353590000.0000
+All banks,Green Exposure,4717470000.0000
+All banks,Non-Green Exposure,9636120000.0000
+All banks,Green Portfolio Percentage,32.8661
+All banks,Exposure-Weighted GDS,-0.0201
+All banks,Exposure-Weighted GDS (Green),-0.0500
+All banks,Exposure-Weighted GDS (Non-Green),-0.0054
+All banks,High-Risk Green Exposure (Top Quartile GDS),1206550000.0000
+All banks,Top-Decile Greenwashing Exposure,447490000.0000
+All banks,High Transition-Risk Exposure,4018380000.0000
+All banks,High Transition-Risk Green Exposure,1464520000.0000
+All banks,Total Green Discount Value,11668240.0000
+All banks,Discount Value at Risk,939130.0000
+All banks,Discount Value - High Transition Risk,3473220.0000
+All banks,Discount Value - Both Flags,791935.0000
+All banks,Top Five Borrower Concentration,15.8570
+All banks,Number of High-Risk Borrowers,13.0000
+All banks,Policy at 2.0: Affected Borrowers,9.0000
+All banks,Policy at 2.0: Affected Loans,45.0000
+All banks,Policy at 2.0: Affected Exposure,447490000.0000
+All banks,Policy at 2.0: Discount Removed,939130.0000
+All banks,Policy at 2.0: Remaining Discount,10729110.0000
+Bank A,Total Exposure,7594340000.0000
+Bank A,Green Exposure,2662230000.0000
+Bank A,Non-Green Exposure,4932110000.0000
+Bank A,Green Portfolio Percentage,35.0554
+Bank A,Exposure-Weighted GDS,0.0412
+Bank A,Exposure-Weighted GDS (Green),0.1101
+Bank A,Exposure-Weighted GDS (Non-Green),0.0039
+Bank A,High-Risk Green Exposure (Top Quartile GDS),836140000.0000
+Bank A,Top-Decile Greenwashing Exposure,295960000.0000
+Bank A,High Transition-Risk Exposure,2085820000.0000
+Bank A,High Transition-Risk Green Exposure,930030000.0000
+Bank A,Total Green Discount Value,6549085.0000
+Bank A,Discount Value at Risk,553220.0000
+Bank A,Discount Value - High Transition Risk,2087255.0000
+Bank A,Discount Value - Both Flags,425820.0000
+Bank A,Top Five Borrower Concentration,19.0416
+Bank A,Number of High-Risk Borrowers,11.0000
+Bank A,Policy at 2.0: Affected Borrowers,8.0000
+Bank A,Policy at 2.0: Affected Loans,22.0000
+Bank A,Policy at 2.0: Affected Exposure,295960000.0000
+Bank A,Policy at 2.0: Discount Removed,553220.0000
+Bank A,Policy at 2.0: Remaining Discount,5995865.0000
+Bank B,Total Exposure,4437890000.0000
+Bank B,Green Exposure,1302130000.0000
+Bank B,Non-Green Exposure,3135760000.0000
+Bank B,Green Portfolio Percentage,29.3412
+Bank B,Exposure-Weighted GDS,-0.0227
+Bank B,Exposure-Weighted GDS (Green),-0.4070
+Bank B,Exposure-Weighted GDS (Non-Green),0.1369
+Bank B,High-Risk Green Exposure (Top Quartile GDS),188960000.0000
+Bank B,Top-Decile Greenwashing Exposure,69510000.0000
+Bank B,High Transition-Risk Exposure,1361650000.0000
+Bank B,High Transition-Risk Green Exposure,289700000.0000
+Bank B,Total Green Discount Value,3242645.0000
+Bank B,Discount Value at Risk,196820.0000
+Bank B,Discount Value - High Transition Risk,761190.0000
+Bank B,Discount Value - Both Flags,189425.0000
+Bank B,Top Five Borrower Concentration,24.4046
+Bank B,Number of High-Risk Borrowers,11.0000
+Bank B,Policy at 2.0: Affected Borrowers,8.0000
+Bank B,Policy at 2.0: Affected Loans,13.0000
+Bank B,Policy at 2.0: Affected Exposure,69510000.0000
+Bank B,Policy at 2.0: Discount Removed,196820.0000
+Bank B,Policy at 2.0: Remaining Discount,3045825.0000
+Bank C,Total Exposure,2321360000.0000
+Bank C,Green Exposure,753110000.0000
+Bank C,Non-Green Exposure,1568250000.0000
+Bank C,Green Portfolio Percentage,32.4426
+Bank C,Exposure-Weighted GDS,-0.2153
+Bank C,Exposure-Weighted GDS (Green),0.0013
+Bank C,Exposure-Weighted GDS (Non-Green),-0.3193
+Bank C,High-Risk Green Exposure (Top Quartile GDS),181450000.0000
+Bank C,Top-Decile Greenwashing Exposure,82020000.0000
+Bank C,High Transition-Risk Exposure,570910000.0000
+Bank C,High Transition-Risk Green Exposure,244790000.0000
+Bank C,Total Green Discount Value,1876510.0000
+Bank C,Discount Value at Risk,189090.0000
+Bank C,Discount Value - High Transition Risk,624775.0000
+Bank C,Discount Value - Both Flags,176690.0000
+Bank C,Top Five Borrower Concentration,23.8332
+Bank C,Number of High-Risk Borrowers,11.0000
+Bank C,Policy at 2.0: Affected Borrowers,7.0000
+Bank C,Policy at 2.0: Affected Loans,10.0000
+Bank C,Policy at 2.0: Affected Exposure,82020000.0000
+Bank C,Policy at 2.0: Discount Removed,189090.0000
+Bank C,Policy at 2.0: Remaining Discount,1687420.0000

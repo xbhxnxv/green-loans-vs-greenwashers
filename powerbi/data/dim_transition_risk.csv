@@ -1,0 +1,4 @@
+transition_risk,risk_order,risk_description
+High,1,Sectors with the largest direct emissions and the most exposure to carbon pricing and decarbonisation policy (researcher classification)
+Medium,2,Sectors with moderate emissions or mainly indirect exposure (researcher classification)
+Low,3,Sectors with low direct operational emissions (researcher classification)

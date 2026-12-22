@@ -1,0 +1,17 @@
+transition_sector,transition_risk,risk_rationale,data_status
+Automobiles (ICE-heavy),High,"Product portfolios are still dominated by internal-combustion vehicles and components, exposing firms to emissions standards, EV substitution and stranded-product risk.",RESEARCHER_CLASSIFICATION
+Cement,High,"Cement production releases CO2 both from burning fuel and from the chemical reaction in the kiln, so deep cuts require new technology such as carbon capture.",RESEARCHER_CLASSIFICATION
+Coal Mining and Trading,High,"Core earnings come from mining or trading thermal coal, the fuel most directly targeted by climate policy and financed-emissions limits.",RESEARCHER_CLASSIFICATION
+Diversified (Cement and Chemicals),High,"Group earnings include cement and chemicals businesses, both emissions-intensive and facing significant decarbonisation requirements.",RESEARCHER_CLASSIFICATION
+Metals and Mining,High,"Steel, aluminium and mining are among the most emissions-intensive industrial processes and need costly process changes (e.g. green hydrogen, scrap-based routes) to decarbonise.",RESEARCHER_CLASSIFICATION
+Oil and Gas,High,"Revenue depends on producing, refining or selling fossil fuels, so the business is directly exposed to carbon pricing, falling long-run demand and decarbonisation policy.",RESEARCHER_CLASSIFICATION
+Power (Thermal),High,"Generation is dominated by coal-fired plants, which carry very high direct (Scope 1) emissions and face phase-down pressure and rising compliance costs.",RESEARCHER_CLASSIFICATION
+Consumer Goods,Medium,"Moderate manufacturing and supply-chain (packaging, agriculture) emissions; exposure is mainly indirect through input costs and consumer expectations.",RESEARCHER_CLASSIFICATION
+Industrials,Medium,Capital-goods and engineering firms have moderate direct emissions; demand can rise or fall with the transition depending on their product mix.,RESEARCHER_CLASSIFICATION
+Power Transmission,Medium,"Transmission is needed for the energy transition and has low direct emissions, but grid losses and dependence on a fossil-heavy generation mix create indirect exposure.",RESEARCHER_CLASSIFICATION
+Transport and Logistics,Medium,Port and logistics operations use fuel-intensive equipment and depend on trade volumes that include fossil-fuel cargo.,RESEARCHER_CLASSIFICATION
+Financials,Low,Own operational emissions are low. Note: financed emissions through lending and investment can be material but are outside this simplified operational classification.,RESEARCHER_CLASSIFICATION
+Healthcare,Low,Pharmaceutical and hospital operations have moderate energy use but relatively low direct emissions compared with heavy industry.,RESEARCHER_CLASSIFICATION
+IT Services,Low,Direct operational emissions are generally low (offices and data centres) compared with heavy industry.,RESEARCHER_CLASSIFICATION
+Renewable Power,Low,"Generation is from solar and wind, so direct operational emissions are low and the business model is aligned with decarbonisation (construction and supply-chain impacts still exist).",RESEARCHER_CLASSIFICATION
+Telecom,Low,Emissions come mainly from purchased electricity and backup diesel for network sites; direct process emissions are low.,RESEARCHER_CLASSIFICATION

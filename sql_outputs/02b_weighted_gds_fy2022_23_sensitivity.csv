@@ -1,0 +1,7 @@
+bank_name,portfolio,num_loans_with_score,exposure_weighted_gds_fy2022_23,covered_pct_of_exposure
+Bank A,Green,221,0.1297,95.53
+Bank A,Non-green,422,0.0663,96.10
+Bank B,Green,148,-0.1855,88.63
+Bank B,Non-green,316,0.1462,96.62
+Bank C,Green,103,0.0690,93.58
+Bank C,Non-green,212,-0.1269,95.91

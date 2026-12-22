@@ -1,0 +1,33 @@
+company_name,sector,gds,transition_risk,num_green_loans,green_exposure_gbp,annual_discount_value_gbp,flag
+Reliance Industries,Energy,1.479,High,8,134510000.00,333070.00,High transition risk
+Adani Enterprises,Energy,1.646,High,4,134110000.00,275890.00,High transition risk
+ONGC,Energy,1.639,High,4,105860000.00,275845.00,High transition risk
+TVS Motor,Auto,-1.468,High,10,104590000.00,246130.00,High transition risk
+Bosch India,Auto,-0.362,High,11,79630000.00,209605.00,High transition risk
+Bajaj Auto,Auto,-1.000,High,7,77510000.00,195070.00,High transition risk
+Maruti Suzuki,Auto,0.137,High,7,86730000.00,186250.00,High transition risk
+Tata Steel,Metals & Mining,3.325,High,7,58650000.00,169895.00,Top-decile GDS and High transition risk
+UltraTech Cement,Cement,1.294,High,6,65020000.00,166290.00,High transition risk
+Coal India,Energy,2.109,High,4,122270000.00,148420.00,Top-decile GDS and High transition risk
+NTPC,Energy,-0.274,High,6,50710000.00,147020.00,High transition risk
+Vedanta Limited,Metals & Mining,4.615,High,7,57070000.00,132225.00,Top-decile GDS and High transition risk
+Indian Oil Corporation,Oil & Gas,2.107,High,6,47330000.00,122740.00,Top-decile GDS and High transition risk
+BPCL,Oil & Gas,4.349,High,4,42630000.00,118075.00,Top-decile GDS and High transition risk
+Ambuja Cements,Cement,0.287,High,4,34240000.00,113405.00,High transition risk
+Indus Towers,Telecom,3.616,Low,6,34560000.00,91295.00,Top-decile GDS
+Eicher Motors,Auto,0.743,High,6,37590000.00,78825.00,High transition risk
+Jindal Steel,Metals & Mining,2.701,High,5,29710000.00,71960.00,Top-decile GDS and High transition risk
+SAIL,Metals & Mining,1.943,High,5,26430000.00,69605.00,High transition risk
+Ashok Leyland,Auto,0.687,High,1,15930000.00,63720.00,High transition risk
+Hindalco Industries,Metals & Mining,0.064,High,4,22460000.00,63220.00,High transition risk
+Tata Consumer,FMCG,2.174,Medium,3,43330000.00,55900.00,Top-decile GDS
+Escorts Kubota,Auto,-1.175,High,4,28350000.00,48195.00,High transition risk
+Hero MotoCorp,Auto,-0.492,High,4,26460000.00,45730.00,High transition risk
+Tata Power,Energy,0.798,High,2,12990000.00,45465.00,High transition risk
+Shree Cement,Cement,0.698,High,3,18990000.00,44820.00,High transition risk
+NALCO,Metals & Mining,-0.618,High,3,13390000.00,42585.00,High transition risk
+JSW Steel,Metals & Mining,2.141,High,3,11940000.00,28620.00,Top-decile GDS and High transition risk
+NMDC,Metals & Mining,-0.572,High,1,11280000.00,16920.00,High transition risk
+Mahindra & Mahindra,Auto,0.108,High,1,3860000.00,5790.00,High transition risk
+ACC,Cement,0.807,High,1,2830000.00,5660.00,High transition risk
+Grasim Industries,Diversified,1.232,High,1,1450000.00,2175.00,High transition risk

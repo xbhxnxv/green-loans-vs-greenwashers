@@ -1,0 +1,168 @@
+// =====================================================================
+// Green Loans vs Greenwashers - DAX measures (paste-ready)
+// How: Model view > select the _Measures table > New measure, paste ONE measure at a time.
+//      (Power BI accepts one 'Name = formula' per New measure.) Set the format shown in the comment.
+// Prerequisite: create the What-if parameter 'GDS Threshold' first (see dashboard_build_guide.md),
+//      which creates the measure [GDS Threshold Value] used by the policy measures.
+// Data: loans/banks SYNTHETIC; GDS REAL (dissertation); transition risk = researcher classification.
+// =====================================================================
+
+// Format: £#,0
+Total Exposure =
+    SUM ( fact_loans[loan_amount_gbp] )
+
+// Format: £#,0
+Green Exposure =
+    CALCULATE ( [Total Exposure], fact_loans[loan_type] = "Green" )
+
+// Format: £#,0
+Non-Green Exposure =
+    CALCULATE ( [Total Exposure], fact_loans[loan_type] = "Non-green" )
+
+// Format: 0.0%
+Green Portfolio Percentage =
+    DIVIDE ( [Green Exposure], [Total Exposure] )
+
+// Format: 0.00
+Exposure-Weighted GDS =
+    DIVIDE ( SUMX ( fact_loans, fact_loans[loan_amount_gbp] * RELATED ( dim_company[gds_fy2023_24] ) ), [Total Exposure] )
+
+// Format: 0.00
+Exposure-Weighted GDS (Green) =
+    CALCULATE ( [Exposure-Weighted GDS], fact_loans[loan_type] = "Green" )
+
+// Format: 0.00
+Exposure-Weighted GDS (Non-Green) =
+    CALCULATE ( [Exposure-Weighted GDS], fact_loans[loan_type] = "Non-green" )
+
+// Format: £#,0
+High-Risk Green Exposure =
+    CALCULATE ( [Green Exposure], dim_company[top_quartile_flag] = 1 )
+
+// Format: £#,0
+Top-Decile GDS Exposure =
+    CALCULATE ( [Green Exposure], dim_company[top_decile_flag] = 1 )
+
+// Format: £#,0
+High Transition-Risk Exposure =
+    CALCULATE ( [Total Exposure], dim_company[high_transition_flag] = 1 )
+
+// Format: £#,0
+High Transition-Risk Green Exposure =
+    CALCULATE ( [Green Exposure], dim_company[high_transition_flag] = 1 )
+
+// Format: £#,0
+Total Green Discount Value =
+    SUM ( fact_loans[annual_discount_value_gbp] )
+
+// Format: £#,0
+Discount Value at Risk =
+    CALCULATE ( [Total Green Discount Value], dim_company[top_decile_flag] = 1 )
+
+// Format: £#,0
+Discount Value - High Transition Risk =
+    CALCULATE ( [Total Green Discount Value], dim_company[high_transition_flag] = 1 )
+
+// Format: £#,0
+Discount Value - Both Flags =
+    CALCULATE ( [Total Green Discount Value], dim_company[top_decile_flag] = 1, dim_company[high_transition_flag] = 1 )
+
+// Format: £#,0
+Top Five Green Borrowers Exposure =
+    SUMX ( TOPN ( 5, VALUES ( dim_company[company_id] ), [Green Exposure], DESC ), [Green Exposure] )
+
+// Format: 0.0%
+Top Five Borrower Concentration =
+    DIVIDE ( [Top Five Green Borrowers Exposure], [Green Exposure] )
+
+// Format: #,0
+Number of High-Risk Borrowers =
+    CALCULATE ( DISTINCTCOUNT ( fact_loans[company_id] ), fact_loans[loan_type] = "Green", dim_company[top_quartile_flag] = 1, dim_company[high_transition_flag] = 1 )
+
+// Format: #,0
+Affected Borrowers (Policy) =
+    CALCULATE ( DISTINCTCOUNT ( fact_loans[company_id] ), fact_loans[loan_type] = "Green", FILTER ( fact_loans, RELATED ( dim_company[gds_fy2023_24] ) > [GDS Threshold Value] ) )
+
+// Format: #,0
+Affected Loans (Policy) =
+    CALCULATE ( COUNTROWS ( fact_loans ), fact_loans[loan_type] = "Green", FILTER ( fact_loans, RELATED ( dim_company[gds_fy2023_24] ) > [GDS Threshold Value] ) )
+
+// Format: £#,0
+Affected Exposure Under Policy Simulation =
+    CALCULATE ( [Green Exposure], FILTER ( fact_loans, RELATED ( dim_company[gds_fy2023_24] ) > [GDS Threshold Value] ) )
+
+// Format: £#,0
+Discount Value Removed (Policy) =
+    CALCULATE ( [Total Green Discount Value], FILTER ( fact_loans, RELATED ( dim_company[gds_fy2023_24] ) > [GDS Threshold Value] ) )
+
+// Format: £#,0
+Remaining Eligible Discount (Policy) =
+    [Total Green Discount Value] - [Discount Value Removed (Policy)]
+
+// Format: £#,0
+Affected Exposure @ Table Threshold =
+    VAR t = SELECTEDVALUE ( policy_thresholds[Threshold] )
+    RETURN
+    CALCULATE ( [Green Exposure], FILTER ( fact_loans, RELATED ( dim_company[gds_fy2023_24] ) > t ) )
+
+// Format: £#,0
+Discount Removed @ Table Threshold =
+    VAR t = SELECTEDVALUE ( policy_thresholds[Threshold] )
+    RETURN
+    CALCULATE ( [Total Green Discount Value], FILTER ( fact_loans, RELATED ( dim_company[gds_fy2023_24] ) > t ) )
+
+// Format: 0.0%
+Top-Decile Share of Green Exposure =
+    DIVIDE ( [Top-Decile GDS Exposure], [Green Exposure] )
+
+// Format: 0.0%
+High Transition-Risk Share of Green Exposure =
+    DIVIDE ( [High Transition-Risk Green Exposure], [Green Exposure] )
+
+// Format: 0.0%
+Share of Green Exposure =
+    DIVIDE ( [Green Exposure], CALCULATE ( [Green Exposure], ALLSELECTED () ) )
+
+// Format: 0.00
+Green Interest Rate =
+    CALCULATE ( [Exposure-Weighted Interest Rate], fact_loans[loan_type] = "Green" )
+
+// Format: #,0
+Companies Count =
+    DISTINCTCOUNT ( gds_company_year[company_id] )
+
+// Format: text
+GDS Flag Color =
+    IF ( MAX ( dim_company[top_quartile_flag] ) = 1, "#F4C7C3", "#FFFFFF" )
+
+// Format: text
+Risk Color =
+    SWITCH ( MAX ( dim_company[transition_risk] ), "High", "#F4C7C3", "Medium", "#FCE8B2", "Low", "#D5EBDD", "#FFFFFF" )
+
+// Format: text
+Priority Color =
+    IF ( MAX ( dim_company[top_quartile_flag] ) = 1 && MAX ( dim_company[high_transition_flag] ) = 1, "#E6A19B", "#FFFFFF" )
+
+// Format: #,0
+Number of Loans =
+    COUNTROWS ( fact_loans )
+
+// Format: #,0
+Number of Green Loans =
+    CALCULATE ( COUNTROWS ( fact_loans ), fact_loans[loan_type] = "Green" )
+
+// Format: 0.00
+Exposure-Weighted Interest Rate =
+    DIVIDE ( SUMX ( fact_loans, fact_loans[loan_amount_gbp] * fact_loans[interest_rate_pct] ), [Total Exposure] )
+
+// Format: 0.0
+Average Green Discount (bps) =
+    CALCULATE ( AVERAGE ( fact_loans[green_discount_bps] ), fact_loans[loan_type] = "Green" )
+
+// Format: 0.00
+GDS Movement =
+    MAX ( dim_company[gds_change] )
+
+// Format: 0.00
+Average GDS =
+    AVERAGE ( gds_company_year[gds] )

@@ -1,0 +1,5 @@
+bank_name,total_green_discount_gbp,top_decile_gds_discount_gbp,high_risk_discount_gbp,both_flags_discount_gbp,top_decile_pct_of_total,high_risk_pct_of_total,both_flags_pct_of_total
+Bank A,6549085.00,553220.00,2087255.00,425820.00,8.45,31.87,6.50
+Bank B,3242645.00,196820.00,761190.00,189425.00,6.07,23.47,5.84
+Bank C,1876510.00,189090.00,624775.00,176690.00,10.08,33.29,9.42
+All banks,11668240.00,939130.00,3473220.00,791935.00,8.05,29.77,6.79

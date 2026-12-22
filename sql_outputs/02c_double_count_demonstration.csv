@@ -1,0 +1,4 @@
+method,total_exposure_gbp
+Correct: loans only,14353590000.00
+Correct: loans joined to FY2023-24 GDS only,14353590000.00
+WRONG: loans joined to ALL GDS rows (double counting),28029370000.00

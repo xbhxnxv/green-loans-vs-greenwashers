@@ -1,0 +1,24 @@
+bank_name,company_name,sector,gds,num_green_loans,green_exposure_gbp,pct_of_bank_green_portfolio
+Bank A,Coal India,Energy,2.109,3,116890000.00,4.39
+Bank A,Vedanta Limited,Metals & Mining,4.615,4,40420000.00,1.52
+Bank A,Tata Consumer,FMCG,2.174,2,38370000.00,1.44
+Bank A,Tata Steel,Metals & Mining,3.325,4,29790000.00,1.12
+Bank A,Indus Towers,Telecom,3.616,5,29630000.00,1.11
+Bank A,BPCL,Oil & Gas,4.349,2,28700000.00,1.08
+Bank A,Indian Oil Corporation,Oil & Gas,2.107,1,8320000.00,0.31
+Bank A,JSW Steel,Metals & Mining,2.141,1,3840000.00,0.14
+Bank B,Indian Oil Corporation,Oil & Gas,2.107,3,20940000.00,1.61
+Bank B,Tata Steel,Metals & Mining,3.325,1,11720000.00,0.90
+Bank B,Jindal Steel,Metals & Mining,2.701,3,10500000.00,0.81
+Bank B,Vedanta Limited,Metals & Mining,4.615,2,7300000.00,0.56
+Bank B,BPCL,Oil & Gas,4.349,1,5410000.00,0.42
+Bank B,Coal India,Energy,2.109,1,5380000.00,0.41
+Bank B,Indus Towers,Telecom,3.616,1,4930000.00,0.38
+Bank B,JSW Steel,Metals & Mining,2.141,1,3330000.00,0.26
+Bank C,Jindal Steel,Metals & Mining,2.701,2,19210000.00,2.55
+Bank C,Indian Oil Corporation,Oil & Gas,2.107,2,18070000.00,2.40
+Bank C,Tata Steel,Metals & Mining,3.325,2,17140000.00,2.28
+Bank C,Vedanta Limited,Metals & Mining,4.615,1,9350000.00,1.24
+Bank C,BPCL,Oil & Gas,4.349,1,8520000.00,1.13
+Bank C,Tata Consumer,FMCG,2.174,1,4960000.00,0.66
+Bank C,JSW Steel,Metals & Mining,2.141,1,4770000.00,0.63

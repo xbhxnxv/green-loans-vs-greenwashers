@@ -1,0 +1,17 @@
+transition_risk,transition_sector,num_borrowers,green_exposure_gbp
+High,Automobiles (ICE-heavy),9,460650000.00
+High,Oil and Gas,4,330330000.00
+High,Coal Mining and Trading,2,256380000.00
+High,Metals and Mining,8,230930000.00
+High,Cement,4,121080000.00
+High,Power (Thermal),2,63700000.00
+High,Diversified (Cement and Chemicals),1,1450000.00
+Medium,Consumer Goods,14,657440000.00
+Medium,Industrials,5,193120000.00
+Medium,Transport and Logistics,1,77740000.00
+Medium,Power Transmission,1,37520000.00
+Low,Financials,24,1178220000.00
+Low,IT Services,9,669920000.00
+Low,Healthcare,10,211300000.00
+Low,Telecom,3,154190000.00
+Low,Renewable Power,1,73500000.00

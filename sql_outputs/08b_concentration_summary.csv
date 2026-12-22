@@ -1,0 +1,4 @@
+bank_name,num_green_borrowers,top5_green_exposure_gbp,bank_total_green_exposure_gbp,top5_concentration_pct,largest_borrower_pct
+Bank A,85,506930000.00,2662230000.00,19.04,4.39
+Bank B,79,317780000.00,1302130000.00,24.40,5.78
+Bank C,69,179490000.00,753110000.00,23.83,6.39

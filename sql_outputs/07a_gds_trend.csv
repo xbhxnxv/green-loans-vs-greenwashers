@@ -1,0 +1,95 @@
+company_name,sector,gds_fy2022_23,gds_fy2023_24,gds_change,percentile_fy2022_23,percentile_fy2023_24,percentile_change,direction
+Angel One,Financial Services,-1.192,1.184,2.376,16.1,78.6,62.5,Increasing
+Jindal Steel,Metals & Mining,0.415,2.701,2.285,66.7,95.9,29.2,Increasing
+Eicher Motors,Auto,-1.023,0.743,1.766,24.7,71.4,46.7,Increasing
+Maruti Suzuki,Auto,-1.503,0.137,1.639,9.7,59.2,49.5,Increasing
+Tata Consumer,FMCG,0.540,2.174,1.635,68.8,94.9,26.1,Increasing
+Apollo Hospitals,Pharma,0.157,1.589,1.432,64.5,84.7,20.2,Increasing
+Indus Towers,Telecom,2.252,3.616,1.364,92.5,98.0,5.5,Increasing
+SBI Life,Insurance,-0.016,1.228,1.244,58.1,80.6,22.5,Increasing
+Federal Bank,Banking,-1.567,-0.390,1.178,7.5,46.9,39.4,Increasing
+Tata Power,Energy,-0.374,0.798,1.173,51.6,73.5,21.9,Increasing
+Cholamandalam,Financial Services,-1.971,-0.831,1.140,5.4,30.6,25.2,Increasing
+Divi's Labs,Pharma,-0.342,0.769,1.111,52.7,72.4,19.7,Increasing
+Adani Enterprises,Energy,0.564,1.646,1.082,69.9,86.7,16.8,Increasing
+Paytm,Financial Services,-2.667,-1.685,0.982,0.0,8.2,8.2,Increasing
+LTIMindtree,IT,0.682,1.653,0.971,71.0,87.8,16.8,Increasing
+HDFC Bank,Banking,-0.397,0.538,0.935,49.5,66.3,16.8,Increasing
+Adani Green,Energy,-2.113,-1.203,0.909,4.3,22.4,18.1,Increasing
+Asian Paints,Consumer,-2.296,-1.390,0.906,2.2,16.3,14.1,Increasing
+Vodafone Idea,Telecom,-0.687,0.165,0.852,35.5,60.2,24.7,Increasing
+Alkem Labs,Pharma,-0.937,-0.147,0.790,30.1,54.1,24.0,Increasing
+Sun Pharma,Pharma,-0.095,0.627,0.723,57.0,68.4,11.4,Increasing
+Mphasis,IT,-1.082,-0.399,0.683,20.4,45.9,25.5,Increasing
+Ashok Leyland,Auto,0.080,0.687,0.607,62.4,69.4,7.0,Increasing
+Siemens India,Infrastructure,-1.500,-0.915,0.586,10.8,28.6,17.8,Increasing
+ONGC,Energy,1.063,1.639,0.576,75.3,85.7,10.4,Increasing
+Vedanta Limited,Metals & Mining,4.084,4.615,0.532,97.8,100.0,2.2,Increasing
+HDFC Life,Insurance,-0.984,-0.494,0.490,28.0,42.9,14.9,Increasing
+Emami,FMCG,-0.634,-0.174,0.460,37.6,53.1,15.5,Increasing
+NTPC,Energy,-0.649,-0.274,0.375,36.6,51.0,14.4,Increasing
+Bajaj Finance,Financial Services,-1.179,-0.809,0.370,17.2,32.7,15.5,Increasing
+Tech Mahindra,IT,-0.775,-0.442,0.333,34.4,44.9,10.5,Increasing
+SAIL,Metals & Mining,1.621,1.943,0.322,86.0,90.8,4.8,Increasing
+NALCO,Metals & Mining,-0.928,-0.618,0.311,31.2,38.8,7.6,Increasing
+Havells,Consumer,0.729,1.015,0.287,72.0,77.6,5.6,Relatively stable
+BSE Ltd,Financial Services,-2.596,-2.347,0.249,1.1,2.0,0.9,Relatively stable
+Mahindra & Mahindra,Auto,-0.129,0.108,0.238,54.8,58.2,3.4,Relatively stable
+Marico,FMCG,-1.032,-0.876,0.156,23.7,29.6,5.9,Relatively stable
+PolicyBazaar,Financial Services,-1.843,-1.738,0.105,6.5,7.1,0.6,Relatively stable
+Colgate India,FMCG,-0.843,-0.784,0.059,33.3,34.7,1.4,Relatively stable
+Bajaj Auto,Auto,-1.058,-1.000,0.058,22.6,27.6,5.0,Relatively stable
+ABB India,Infrastructure,-1.089,-1.032,0.057,19.4,26.5,7.1,Relatively stable
+Indian Oil Corporation,Oil & Gas,2.052,2.107,0.056,90.3,91.8,1.5,Relatively stable
+UltraTech Cement,Cement,1.245,1.294,0.049,81.7,82.7,1.0,Relatively stable
+LTTS,Infrastructure,-0.551,-0.540,0.012,41.9,40.8,-1.1,Relatively stable
+Hindustan Unilever,FMCG,1.835,1.793,-0.042,89.2,89.8,0.6,Relatively stable
+JSW Steel,Metals & Mining,2.213,2.141,-0.072,91.4,93.9,2.5,Relatively stable
+TVS Motor,Auto,-1.385,-1.468,-0.084,11.8,15.3,3.5,Relatively stable
+NMDC,Metals & Mining,-0.482,-0.572,-0.090,44.1,39.8,-4.3,Relatively stable
+Muthoot Finance,Financial Services,-0.115,-0.238,-0.123,55.9,52.0,-3.9,Relatively stable
+LIC,Insurance,-2.211,-2.338,-0.127,3.2,3.1,-0.1,Relatively stable
+Shree Cement,Cement,0.852,0.698,-0.154,73.1,70.4,-2.7,Relatively stable
+BPCL,Oil & Gas,4.507,4.349,-0.158,100.0,99.0,-1.0,Relatively stable
+Escorts Kubota,Auto,-1.008,-1.175,-0.167,25.8,23.5,-2.3,Relatively stable
+Axis Bank,Banking,-0.630,-0.799,-0.169,38.7,33.7,-5.0,Relatively stable
+Titan,Consumer,-1.351,-1.520,-0.169,12.9,11.2,-1.7,Relatively stable
+Cipla,Pharma,-1.310,-1.481,-0.171,14.0,14.3,0.3,Relatively stable
+Pidilite,Consumer,-1.529,-1.739,-0.210,8.6,6.1,-2.5,Relatively stable
+Coforge,IT,-0.855,-1.070,-0.215,32.3,25.5,-6.8,Relatively stable
+Persistent Systems,IT,-0.989,-1.207,-0.218,26.9,21.4,-5.5,Relatively stable
+Coal India,Energy,2.409,2.109,-0.300,95.7,92.9,-2.8,Relatively stable
+Shriram Finance,Financial Services,-0.436,-0.762,-0.326,48.4,35.7,-12.7,Decreasing
+ITC,FMCG,1.251,0.899,-0.351,82.8,75.5,-7.3,Decreasing
+Bosch India,Auto,0.018,-0.362,-0.380,59.1,48.0,-11.1,Decreasing
+Adani Ports,Infrastructure,0.060,-0.352,-0.413,61.3,49.0,-12.3,Decreasing
+Hindalco Industries,Metals & Mining,0.535,0.064,-0.471,67.7,57.1,-10.6,Decreasing
+Biocon,Pharma,1.727,1.226,-0.501,87.1,79.6,-7.5,Decreasing
+Grasim Industries,Diversified,1.745,1.232,-0.513,88.2,81.6,-6.6,Decreasing
+Larsen & Toubro,Infrastructure,1.196,0.613,-0.584,77.4,67.3,-10.1,Decreasing
+Wipro,IT,-0.174,-0.758,-0.584,53.8,36.7,-17.1,Decreasing
+ACC,Cement,1.395,0.807,-0.589,84.9,74.5,-10.4,Decreasing
+ICICI Bank,Banking,-0.945,-1.578,-0.633,29.0,10.2,-18.8,Decreasing
+TCS,IT,-0.579,-1.245,-0.666,39.8,18.4,-21.4,Decreasing
+Kotak Mahindra Bank,Banking,-0.554,-1.237,-0.682,40.9,19.4,-21.5,Decreasing
+Infosys,IT,-1.066,-1.818,-0.752,21.5,5.1,-16.4,Decreasing
+Tata Steel,Metals & Mining,4.104,3.325,-0.780,98.9,96.9,-2.0,Decreasing
+Hero MotoCorp,Auto,0.292,-0.492,-0.783,65.6,43.9,-21.7,Decreasing
+Bajaj Finserv,Financial Services,-0.437,-1.235,-0.798,47.3,20.4,-26.9,Decreasing
+IDFC First Bank,Banking,-1.103,-1.932,-0.829,18.3,4.1,-14.2,Decreasing
+PNB,Banking,-0.505,-1.341,-0.836,43.0,17.3,-25.7,Decreasing
+Britannia,FMCG,0.021,-0.829,-0.850,60.2,31.6,-28.6,Decreasing
+Reliance Industries,Energy,2.344,1.479,-0.865,94.6,83.7,-10.9,Decreasing
+Ambuja Cements,Cement,1.213,0.287,-0.926,79.6,62.2,-17.4,Decreasing
+Torrent Pharma,Pharma,1.262,0.324,-0.938,83.9,63.3,-20.6,Decreasing
+Aurobindo Pharma,Pharma,1.101,0.056,-1.045,76.3,56.1,-20.2,Decreasing
+Bank of Baroda,Banking,1.244,0.181,-1.063,80.6,61.2,-19.4,Decreasing
+IndusInd Bank,Banking,-0.386,-1.517,-1.131,50.5,12.2,-38.3,Decreasing
+CDSL,Financial Services,-0.478,-1.656,-1.178,45.2,9.2,-36.0,Decreasing
+Dabur,FMCG,2.955,1.728,-1.227,96.8,88.8,-8.0,Decreasing
+Power Grid,Energy,1.209,-0.068,-1.277,78.5,55.1,-23.4,Decreasing
+Dr Reddy's,Pharma,0.115,-1.165,-1.280,63.4,24.5,-38.9,Decreasing
+Cummins India,Infrastructure,-1.297,-2.582,-1.285,15.1,0.0,-15.1,Decreasing
+Lupin,Pharma,2.299,1.000,-1.299,93.5,76.5,-17.0,Decreasing
+Bharti Airtel,Telecom,0.961,-0.506,-1.468,74.2,41.8,-32.4,Decreasing
+HCL Technologies,IT,-0.468,-2.435,-1.967,46.2,1.0,-45.2,Decreasing

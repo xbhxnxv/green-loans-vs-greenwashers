@@ -1,0 +1,10 @@
+bank_name,transition_risk,green_exposure_gbp,num_borrowers,num_green_loans,pct_of_bank_green_portfolio
+Bank A,High,930030000.00,25,66,34.93
+Bank A,Medium,487270000.00,18,55,18.30
+Bank A,Low,1244930000.00,42,114,46.76
+Bank B,High,289700000.00,24,42,22.25
+Bank B,Medium,329400000.00,18,41,25.30
+Bank B,Low,683030000.00,37,77,52.45
+Bank C,High,244790000.00,21,31,32.50
+Bank C,Medium,149150000.00,15,24,19.80
+Bank C,Low,359170000.00,33,56,47.69

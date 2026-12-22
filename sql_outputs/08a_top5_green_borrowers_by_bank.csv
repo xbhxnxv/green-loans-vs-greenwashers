@@ -1,0 +1,16 @@
+bank_name,borrower_rank,company_name,sector,borrower_green_exposure_gbp,bank_total_green_exposure_gbp,pct_of_bank_green_book
+Bank A,1,Coal India,Energy,116890000.00,2662230000.00,4.39
+Bank A,2,Adani Enterprises,Energy,113930000.00,2662230000.00,4.28
+Bank A,3,TCS,IT,94120000.00,2662230000.00,3.54
+Bank A,4,Bharti Airtel,Telecom,92510000.00,2662230000.00,3.47
+Bank A,5,LIC,Insurance,89480000.00,2662230000.00,3.36
+Bank B,1,TCS,IT,75220000.00,1302130000.00,5.78
+Bank B,2,SBI,Banking,71420000.00,1302130000.00,5.48
+Bank B,3,Titan,Consumer,59360000.00,1302130000.00,4.56
+Bank B,4,HCL Technologies,IT,57920000.00,1302130000.00,4.45
+Bank B,5,TVS Motor,Auto,53860000.00,1302130000.00,4.14
+Bank C,1,TCS,IT,48150000.00,753110000.00,6.39
+Bank C,2,Bosch India,Auto,35450000.00,753110000.00,4.71
+Bank C,3,Wipro,IT,34130000.00,753110000.00,4.53
+Bank C,4,Bajaj Finserv,Financial Services,32410000.00,753110000.00,4.30
+Bank C,5,HDFC Bank,Banking,29350000.00,753110000.00,3.90

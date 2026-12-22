@@ -1,0 +1,6 @@
+stage,num_borrowers
+1. All companies,99
+2. Top-quartile GDS,24
+3. High transition risk,30
+4. Both (top-quartile GDS AND High risk),13
+"5. Both, with at least one green loan",13

@@ -1,0 +1,100 @@
+company_id,company_name,sector,transition_sector,transition_risk,gds,rank_in_sector,sector_size,rank_overall,dense_rank_overall,gds_decile,gds_quartile
+C097,Vedanta Limited,Metals & Mining,Metals and Mining,High,4.615491,1,8,1,1,10,4
+C021,BPCL,Oil & Gas,Oil and Gas,High,4.349341,1,2,2,2,10,4
+C051,Indus Towers,Telecom,Telecom,Low,3.616042,1,3,3,3,10,4
+C090,Tata Steel,Metals & Mining,Metals and Mining,High,3.324593,2,8,4,4,10,4
+C055,Jindal Steel,Metals & Mining,Metals and Mining,High,2.700875,3,8,5,5,10,4
+C088,Tata Consumer,FMCG,Consumer Goods,Medium,2.174468,1,10,6,6,10,4
+C056,JSW Steel,Metals & Mining,Metals and Mining,High,2.141192,4,8,7,7,10,4
+C027,Coal India,Energy,Coal Mining and Trading,High,2.108720,1,8,8,8,10,4
+C050,Indian Oil Corporation,Oil & Gas,Oil and Gas,High,2.107446,2,2,9,9,10,4
+C081,SAIL,Metals & Mining,Metals and Mining,High,1.943375,5,8,10,10,9,4
+C046,Hindustan Unilever,FMCG,Consumer Goods,Medium,1.792778,2,10,11,11,9,4
+C031,Dabur,FMCG,Consumer Goods,Medium,1.727949,3,10,12,12,9,4
+C060,LTIMindtree,IT,IT Services,Low,1.653331,1,10,13,13,9,4
+C003,Adani Enterprises,Energy,Coal Mining and Trading,High,1.646032,2,8,14,14,9,4
+C072,ONGC,Energy,Oil and Gas,High,1.639259,3,8,15,15,9,4
+C009,Apollo Hospitals,Pharma,Healthcare,Low,1.588734,1,10,16,16,9,4
+C080,Reliance Industries,Energy,Oil and Gas,High,1.478880,4,8,17,17,9,4
+C096,UltraTech Cement,Cement,Cement,High,1.294061,1,4,18,18,9,4
+C039,Grasim Industries,Diversified,Diversified (Cement and Chemicals),High,1.232323,1,1,19,19,9,4
+C083,SBI Life,Insurance,Financials,Low,1.227931,1,4,20,20,8,4
+C019,Biocon,Pharma,Healthcare,Low,1.225546,2,10,21,21,8,4
+C008,Angel One,Financial Services,Financials,Low,1.184316,1,10,22,22,8,4
+C040,Havells,Consumer,Consumer Goods,Medium,1.015476,1,4,23,23,8,4
+C062,Lupin,Pharma,Healthcare,Low,0.999829,3,10,24,24,8,4
+C054,ITC,FMCG,Consumer Goods,Medium,0.899384,4,10,25,25,8,3
+C002,ACC,Cement,Cement,High,0.806718,2,4,26,26,8,3
+C089,Tata Power,Energy,Power (Thermal),High,0.798403,5,8,27,27,8,3
+C032,Divi's Labs,Pharma,Healthcare,Low,0.768892,4,10,28,28,8,3
+C034,Eicher Motors,Auto,Automobiles (ICE-heavy),High,0.742720,1,9,29,29,8,3
+C084,Shree Cement,Cement,Cement,High,0.697940,3,4,30,30,7,3
+C010,Ashok Leyland,Auto,Automobiles (ICE-heavy),High,0.687131,2,9,31,31,7,3
+C087,Sun Pharma,Pharma,Healthcare,Low,0.627426,5,10,32,32,7,3
+C058,Larsen & Toubro,Infrastructure,Industrials,Medium,0.612526,1,6,33,33,7,3
+C042,HDFC Bank,Banking,Financials,Low,0.537979,1,10,34,34,7,3
+C069,Nestle India,FMCG,Consumer Goods,Medium,0.375078,5,10,35,35,7,3
+C048,ICICI Lombard,Insurance,Financials,Low,0.351752,2,4,36,36,7,3
+C094,Torrent Pharma,Pharma,Healthcare,Low,0.324117,6,10,37,37,7,3
+C007,Ambuja Cements,Cement,Cement,High,0.287292,4,4,38,38,7,3
+C017,Bank of Baroda,Banking,Financials,Low,0.180895,2,10,39,39,7,3
+C098,Vodafone Idea,Telecom,Telecom,Low,0.164591,2,3,40,40,6,3
+C065,Maruti Suzuki,Auto,Automobiles (ICE-heavy),High,0.136721,3,9,41,41,6,3
+C063,Mahindra & Mahindra,Auto,Automobiles (ICE-heavy),High,0.108236,4,9,42,42,6,3
+C045,Hindalco Industries,Metals & Mining,Metals and Mining,High,0.064163,6,8,43,43,6,3
+C012,Aurobindo Pharma,Pharma,Healthcare,Low,0.056240,7,10,44,44,6,3
+C079,Power Grid,Energy,Power Transmission,Medium,-0.068291,6,8,45,45,6,3
+C006,Alkem Labs,Pharma,Healthcare,Low,-0.146811,8,10,46,46,6,3
+C035,Emami,FMCG,Consumer Goods,Medium,-0.174294,6,10,47,47,6,3
+C067,Muthoot Finance,Financial Services,Financials,Low,-0.237537,2,10,48,48,6,3
+C071,NTPC,Energy,Power (Thermal),High,-0.273546,7,8,49,49,6,3
+C038,Godrej Consumer,FMCG,Consumer Goods,Medium,-0.306585,7,10,50,50,5,2
+C005,Adani Ports,Infrastructure,Transport and Logistics,Medium,-0.352328,2,6,51,51,5,2
+C020,Bosch India,Auto,Automobiles (ICE-heavy),High,-0.361584,5,9,52,52,5,2
+C037,Federal Bank,Banking,Financials,Low,-0.389623,3,10,53,53,5,2
+C066,Mphasis,IT,IT Services,Low,-0.398930,2,10,54,54,5,2
+C092,Tech Mahindra,IT,IT Services,Low,-0.441740,3,10,55,55,5,2
+C044,Hero MotoCorp,Auto,Automobiles (ICE-heavy),High,-0.491587,6,9,56,56,5,2
+C043,HDFC Life,Insurance,Financials,Low,-0.494219,3,4,57,57,5,2
+C018,Bharti Airtel,Telecom,Telecom,Low,-0.506235,3,3,58,58,5,2
+C061,LTTS,Infrastructure,Industrials,Medium,-0.539639,3,6,59,59,5,2
+C070,NMDC,Metals & Mining,Metals and Mining,High,-0.572297,7,8,60,60,4,2
+C068,NALCO,Metals & Mining,Metals and Mining,High,-0.617685,8,8,61,61,4,2
+C082,SBI,Banking,Financials,Low,-0.643727,4,10,62,62,4,2
+C099,Wipro,IT,IT Services,Low,-0.758297,4,10,63,63,4,2
+C085,Shriram Finance,Financial Services,Financials,Low,-0.761670,3,10,64,64,4,2
+C029,Colgate India,FMCG,Consumer Goods,Medium,-0.783556,8,10,65,65,4,2
+C013,Axis Bank,Banking,Financials,Low,-0.798756,5,10,66,66,4,2
+C015,Bajaj Finance,Financial Services,Financials,Low,-0.809074,4,10,67,67,4,2
+C022,Britannia,FMCG,Consumer Goods,Medium,-0.828989,9,10,68,68,4,2
+C025,Cholamandalam,Financial Services,Financials,Low,-0.830740,5,10,69,69,4,2
+C064,Marico,FMCG,Consumer Goods,Medium,-0.876439,10,10,70,70,3,2
+C086,Siemens India,Infrastructure,Industrials,Medium,-0.914633,4,6,71,71,3,2
+C014,Bajaj Auto,Auto,Automobiles (ICE-heavy),High,-0.999681,7,9,72,72,3,2
+C001,ABB India,Infrastructure,Industrials,Medium,-1.031959,5,6,73,73,3,2
+C028,Coforge,IT,IT Services,Low,-1.070147,5,10,74,74,3,2
+C033,Dr Reddy's,Pharma,Healthcare,Low,-1.164680,9,10,75,75,3,1
+C036,Escorts Kubota,Auto,Automobiles (ICE-heavy),High,-1.174761,8,9,76,76,3,1
+C004,Adani Green,Energy,Renewable Power,Low,-1.203452,8,8,77,77,3,1
+C075,Persistent Systems,IT,IT Services,Low,-1.207030,6,10,78,78,3,1
+C016,Bajaj Finserv,Financial Services,Financials,Low,-1.235476,6,10,79,79,3,1
+C057,Kotak Mahindra Bank,Banking,Financials,Low,-1.236564,6,10,80,80,2,1
+C091,TCS,IT,IT Services,Low,-1.244873,7,10,81,81,2,1
+C077,PNB,Banking,Financials,Low,-1.340630,7,10,82,82,2,1
+C011,Asian Paints,Consumer,Consumer Goods,Medium,-1.389692,2,4,83,83,2,1
+C095,TVS Motor,Auto,Automobiles (ICE-heavy),High,-1.468270,9,9,84,84,2,1
+C026,Cipla,Pharma,Healthcare,Low,-1.480859,10,10,85,85,2,1
+C073,Oracle Financial,IT,IT Services,Low,-1.504047,8,10,86,86,2,1
+C052,IndusInd Bank,Banking,Financials,Low,-1.517034,8,10,87,87,2,1
+C093,Titan,Consumer,Consumer Goods,Medium,-1.520233,3,4,88,88,2,1
+C047,ICICI Bank,Banking,Financials,Low,-1.577847,9,10,89,89,2,1
+C024,CDSL,Financial Services,Financials,Low,-1.656156,7,10,90,90,1,1
+C074,Paytm,Financial Services,Financials,Low,-1.685037,8,10,91,91,1,1
+C078,PolicyBazaar,Financial Services,Financials,Low,-1.738162,9,10,92,92,1,1
+C076,Pidilite,Consumer,Consumer Goods,Medium,-1.739368,4,4,93,93,1,1
+C053,Infosys,IT,IT Services,Low,-1.817936,9,10,94,94,1,1
+C049,IDFC First Bank,Banking,Financials,Low,-1.931774,10,10,95,95,1,1
+C059,LIC,Insurance,Financials,Low,-2.338102,4,4,96,96,1,1
+C023,BSE Ltd,Financial Services,Financials,Low,-2.347160,10,10,97,97,1,1
+C041,HCL Technologies,IT,IT Services,Low,-2.434661,10,10,98,98,1,1
+C030,Cummins India,Infrastructure,Industrials,Medium,-2.581788,6,6,99,99,1,1

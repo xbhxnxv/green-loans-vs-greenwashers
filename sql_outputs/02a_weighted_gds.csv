@@ -1,0 +1,9 @@
+bank_name,portfolio,num_loans,exposure_gbp,exposure_weighted_gds,simple_avg_gds_over_loans,difference_weighted_minus_simple
+Bank A,Green,235,2662230000.00,0.1101,-0.0441,0.1542
+Bank A,Non-green,444,4932110000.00,0.0039,-0.0108,0.0148
+Bank B,Green,160,1302130000.00,-0.4070,-0.2252,-0.1818
+Bank B,Non-green,330,3135760000.00,0.1369,0.1306,0.0063
+Bank C,Green,111,753110000.00,0.0013,-0.0984,0.0997
+Bank C,Non-green,220,1568250000.00,-0.3193,-0.1247,-0.1947
+All banks,Green,506,4717470000.00,-0.0500,-0.1133,0.0633
+All banks,Non-green,994,9636120000.00,-0.0054,0.0109,-0.0163

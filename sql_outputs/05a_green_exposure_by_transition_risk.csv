@@ -1,0 +1,4 @@
+transition_risk,green_exposure_gbp,num_borrowers,num_green_loans,pct_of_green_portfolio
+High,1464520000.00,30,139,31.04
+Medium,965820000.00,21,120,20.47
+Low,2287130000.00,47,247,48.48

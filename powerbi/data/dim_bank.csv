@@ -1,0 +1,4 @@
+bank_id,bank_name,bank_type,headquarters,data_status
+B01,Bank A,Large universal bank (fictional),Northgate,SYNTHETIC
+B02,Bank B,Mid-sized commercial bank (fictional),Riverside,SYNTHETIC
+B03,Bank C,Regional corporate lender (fictional),Eastbrook,SYNTHETIC

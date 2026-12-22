@@ -1,0 +1,100 @@
+company_id,company_name,sector,transition_sector,industry,market_cap_inr,company_size,data_status
+C001,ABB India,Infrastructure,Industrials,,990639887562.93,Mid,REAL
+C002,ACC,Cement,Cement,,467909514047.8,Small,REAL
+C003,Adani Enterprises,Energy,Coal Mining and Trading,,3759421949222.42,Large,REAL
+C004,Adani Green,Energy,Renewable Power,,2906937240674.37,Large,REAL
+C005,Adani Ports,Infrastructure,Transport and Logistics,,2898582390610.48,Large,REAL
+C006,Alkem Labs,Pharma,Healthcare,,590890230000.0,Small,REAL
+C007,Ambuja Cements,Cement,Cement,,1345746836985.25,Mid,REAL
+C008,Angel One,Financial Services,Financials,,255804932460.0,Small,REAL
+C009,Apollo Hospitals,Pharma,Healthcare,,914010279534.66,Mid,REAL
+C010,Ashok Leyland,Auto,Automobiles (ICE-heavy),,502846046015.0,Small,REAL
+C011,Asian Paints,Consumer,Consumer Goods,,2729584075551.25,Large,REAL
+C012,Aurobindo Pharma,Pharma,Healthcare,,637940660548.75,Small,REAL
+C013,Axis Bank,Banking,Financials,,3232256345988.56,Large,REAL
+C014,Bajaj Auto,Auto,Automobiles (ICE-heavy),,2553978393905.99,Large,REAL
+C015,Bajaj Finance,Financial Services,Financials,,4477622547673.61,Large,REAL
+C016,Bajaj Finserv,Financial Services,Financials,,2620507854159.9,Large,REAL
+C017,Bank of Baroda,Banking,Financials,,1365498120237.97,Mid,REAL
+C018,Bharti Airtel,Telecom,Telecom,,7425973637740.94,Large,REAL
+C019,Biocon,Pharma,Healthcare,,316136028690.58,Small,REAL
+C020,Bosch India,Auto,Automobiles (ICE-heavy),,885732373973.91,Mid,REAL
+C021,BPCL,Oil & Gas,Oil and Gas,,1286902616204.38,Mid,REAL
+C022,Britannia,FMCG,Consumer Goods,,1182964418730.0,Mid,REAL
+C023,BSE Ltd,Financial Services,Financials,,340593393175.9,Small,REAL
+C024,CDSL,Financial Services,Financials,,178898769897.46,Small,REAL
+C025,Cholamandalam,Financial Services,Financials,,971508080942.15,Mid,REAL
+C026,Cipla,Pharma,Healthcare,,1208588084038.68,Mid,REAL
+C027,Coal India,Energy,Coal Mining and Trading,,2675240404365.01,Large,REAL
+C028,Coforge,IT,IT Services,,340166914411.8,Small,REAL
+C029,Colgate India,FMCG,Consumer Goods,,737176289673.0,Small,REAL
+C030,Cummins India,Infrastructure,Industrials,,833332500000.0,Small,REAL
+C031,Dabur,FMCG,Consumer Goods,,927042330862.97,Mid,REAL
+C032,Divi's Labs,Pharma,Healthcare,,914618911636.33,Mid,REAL
+C033,Dr Reddy's,Pharma,Healthcare,,1025465659611.77,Mid,REAL
+C034,Eicher Motors,Auto,Automobiles (ICE-heavy),,1100506982028.42,Mid,REAL
+C035,Emami,FMCG,Consumer Goods,,187411277664.18,Small,REAL
+C036,Escorts Kubota,Auto,Automobiles (ICE-heavy),,301175224801.31,Small,REAL
+C037,Federal Bank,Banking,Financials,,365789853655.5,Small,REAL
+C038,Godrej Consumer,FMCG,Consumer Goods,,1280366537784.6,Mid,REAL
+C039,Grasim Industries,Diversified,Diversified (Cement and Chemicals),,1551771039357.92,Mid,REAL
+C040,Havells,Consumer,Consumer Goods,,949424790450.0,Mid,REAL
+C041,HCL Technologies,IT,IT Services,,4179918894741.45,Large,REAL
+C042,HDFC Bank,Banking,Financials,,10999549707504.46,Large,REAL
+C043,HDFC Life,Insurance,Financials,,1361958506471.45,Mid,REAL
+C044,Hero MotoCorp,Auto,Automobiles (ICE-heavy),,944090398477.08,Mid,REAL
+C045,Hindalco Industries,Metals & Mining,Metals and Mining,,1244104320357.0,Mid,REAL
+C046,Hindustan Unilever,FMCG,Consumer Goods,,5320297203561.97,Large,REAL
+C047,ICICI Bank,Banking,Financials,,7677519901379.38,Large,REAL
+C048,ICICI Lombard,Insurance,Financials,,829928379427.5,Small,REAL
+C049,IDFC First Bank,Banking,Financials,,533072269304.05,Small,REAL
+C050,Indian Oil Corporation,Oil & Gas,Oil and Gas,,2310179307257.25,Large,REAL
+C051,Indus Towers,Telecom,Telecom,,784349135644.37,Small,REAL
+C052,IndusInd Bank,Banking,Financials,,1208730883903.0,Mid,REAL
+C053,Infosys,IT,IT Services,,6201853250907.78,Large,REAL
+C054,ITC,FMCG,Consumer Goods,,5149507547787.9,Large,REAL
+C055,Jindal Steel,Metals & Mining,Metals and Mining,,851211480453.83,Small,REAL
+C056,JSW Steel,Metals & Mining,Metals and Mining,,2022784254976.26,Mid,REAL
+C057,Kotak Mahindra Bank,Banking,Financials,,3549432824045.53,Large,REAL
+C058,Larsen & Toubro,Infrastructure,Industrials,,5174115080809.12,Large,REAL
+C059,LIC,Insurance,Financials,,5794646798190.04,Large,REAL
+C060,LTIMindtree,IT,IT Services,,1461145161717.96,Mid,REAL
+C061,LTTS,Infrastructure,Industrials,,579811291513.78,Small,REAL
+C062,Lupin,Pharma,Healthcare,,736741680704.35,Small,REAL
+C063,Mahindra & Mahindra,Auto,Automobiles (ICE-heavy),,2141874402315.99,Large,REAL
+C064,Marico,FMCG,Consumer Goods,,642735993096.57,Small,REAL
+C065,Maruti Suzuki,Auto,Automobiles (ICE-heavy),,3961582350487.39,Large,REAL
+C066,Mphasis,IT,IT Services,,451282897077.17,Small,REAL
+C067,Muthoot Finance,Financial Services,Financials,,594343918631.58,Small,REAL
+C068,NALCO,Metals & Mining,Metals and Mining,,280178184711.81,Small,REAL
+C069,Nestle India,FMCG,Consumer Goods,,2947621322752.0,Large,REAL
+C070,NMDC,Metals & Mining,Metals and Mining,,591249730237.5,Small,REAL
+C071,NTPC,Energy,Power (Thermal),,3256140369429.69,Large,REAL
+C072,ONGC,Energy,Oil and Gas,,3372143687600.44,Large,REAL
+C073,Oracle Financial,IT,IT Services,,760465743053.48,Small,REAL
+C074,Paytm,Financial Services,Financials,,255849351820.19,Small,REAL
+C075,Persistent Systems,IT,IT Services,,606960380700.01,Small,REAL
+C076,Pidilite,Consumer,Consumer Goods,,1533304552463.56,Mid,REAL
+C077,PNB,Banking,Financials,,1369770352216.68,Mid,REAL
+C078,PolicyBazaar,Financial Services,Financials,,504296060095.5,Small,REAL
+C079,Power Grid,Energy,Power Transmission,,2575337140714.72,Large,REAL
+C080,Reliance Industries,Energy,Oil and Gas,,20106845826527.38,Large,REAL
+C081,SAIL,Metals & Mining,Metals and Mining,,554523020048.25,Small,REAL
+C082,SBI,Banking,Financials,,6714431570658.87,Large,REAL
+C083,SBI Life,Insurance,Financials,,1502448563866.25,Mid,REAL
+C084,Shree Cement,Cement,Cement,,926656424677.76,Mid,REAL
+C085,Shriram Finance,Financial Services,Financials,,886795856982.4,Mid,REAL
+C086,Siemens India,Infrastructure,Industrials,,767708239414.95,Small,REAL
+C087,Sun Pharma,Pharma,Healthcare,,3888242402788.53,Large,REAL
+C088,Tata Consumer,FMCG,Consumer Goods,,1057481319341.52,Mid,REAL
+C089,Tata Power,Energy,Power (Thermal),,1259602888433.01,Mid,REAL
+C090,Tata Steel,Metals & Mining,Metals and Mining,,1943737526296.47,Mid,REAL
+C091,TCS,IT,IT Services,,14024792822687.83,Large,REAL
+C092,Tech Mahindra,IT,IT Services,,1101476802455.43,Mid,REAL
+C093,Titan,Consumer,Consumer Goods,,3372430682121.55,Large,REAL
+C094,Torrent Pharma,Pharma,Healthcare,,880161244315.31,Small,REAL
+C095,TVS Motor,Auto,Automobiles (ICE-heavy),,1022316252656.13,Mid,REAL
+C096,UltraTech Cement,Cement,Cement,,2809639131080.83,Large,REAL
+C097,Vedanta Limited,Metals & Mining,Metals and Mining,,1007642145439.29,Mid,REAL
+C098,Vodafone Idea,Telecom,Telecom,,664087619968.75,Small,REAL
+C099,Wipro,IT,IT Services,,2505730993285.98,Large,REAL
